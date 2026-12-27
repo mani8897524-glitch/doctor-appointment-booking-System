@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Medicare | Full-Stack Doctor Appointment Booking System
 
 Medicare is a premium, web-based healthcare platform designed to connect patients with certified medical professionals. The application supports secure appointment booking, role-based dashboards, and interactive availability schedules.
@@ -92,3 +93,6 @@ Seed data has been automatically loaded. You can use the credentials helper pane
    npm run dev
    ```
    *The frontend will compile and open on [http://localhost:5173](http://localhost:5173).*
+=======
+# doctor-appointment-booking-System
+>>>>>>> 4fea8896ae09b49cd76d92b4f2908ddcecf80520
